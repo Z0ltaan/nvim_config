@@ -21,4 +21,16 @@ vim.api.nvim_create_autocmd('TextYankPost', {
   end,
 })
 
+-- vim.api.nvim_create_autocmd("BufLeave", {
+--   callback = function()
+--     if vim.bo.buftype == "" and vim.fn.expand("%") == "" and vim.api.nvim_buf_get_name(0) == "" and not vim.bo.modified then
+--       vim.schedule(function()
+--         if vim.api.nvim_buf_is_valid(0) then
+--           vim.cmd("bd " .. vim.api.nvim_get_current_buf())
+--         end
+--       end)
+--     end
+--   end,
+-- })
+
 -- nvim.api.nvim_create_autocmd ''
