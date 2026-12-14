@@ -12,7 +12,11 @@ local servers = {
   },
   -- cssls = {},
   -- html = {},
+  gopls = {},
   pyright = { cmd = { 'pyright-langserver', '--stdio' } },
+  omnisharp = {},
+  ts_ls = {},
+  vue_ls = {},
   -- ts_ls = {},
   -- glsl_analyzer = {},
 }

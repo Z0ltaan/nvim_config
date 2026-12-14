@@ -4,7 +4,8 @@ local formatters = {
   'ruff',
   'cmakelang',
   'sql-formatter',
-  'clang-format'
+  'clang-format',
+  'gofmt'
 }
 
 return formatters

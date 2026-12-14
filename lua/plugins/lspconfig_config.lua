@@ -133,9 +133,9 @@ return {
 
       local capabilities = require('blink.cmp').get_lsp_capabilities()
 
-      local ensure_installed = vim.tbl_keys(servers)
-      vim.list_extend(ensure_installed, formatters)
-      require('mason-tool-installer').setup { ensure_installed = ensure_installed, run_on_start = true }
+      -- local ensure_installed = vim.tbl_keys(servers)
+      -- vim.list_extend(ensure_installed, formatters)
+      -- require('mason-lspconfig').setup { ensure_installed = ensure_installed, run_on_start = true }
 
       for server, setup in pairs(servers) do
         setup.capabilities = vim.tbl_deep_extend('force', {}, capabilities, setup.capabilities or {})
